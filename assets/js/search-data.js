@@ -150,6 +150,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/2026/a_deepness_in_the_sky/";
+            },},{id: "books-a-wizard-of-earthsea",
+          title: 'A Wizard of Earthsea',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/2026/a_wizard_of_earthsea/";
             },},{id: "books-an-immense-world",
           title: 'An Immense World',
           description: "",
